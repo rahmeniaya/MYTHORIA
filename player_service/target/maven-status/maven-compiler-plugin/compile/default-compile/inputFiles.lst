@@ -1,7 +1,7 @@
-E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\config\OpenApiConfig.java
-E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\controller\PlayerController.java
-E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\controller\PlayerDto.java
-E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\entity\Player.java
+E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\OpenApiConfig.java
+E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\Player.java
+E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\PlayerController.java
+E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\PlayerDto.java
+E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\PlayerRepository.java
+E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\PlayerService.java
 E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\PlayerServiceApplication.java
-E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\repository\PlayerRepository.java
-E:\Projets\MYTHORIA\mythoria\player_service\src\main\java\com\example\player_service\service\PlayerService.java
