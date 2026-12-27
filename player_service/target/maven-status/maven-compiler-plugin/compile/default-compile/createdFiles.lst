@@ -1,0 +1,7 @@
+com\example\player_service\config\OpenApiConfig.class
+com\example\player_service\controller\PlayerDto.class
+com\example\player_service\service\PlayerService.class
+com\example\player_service\PlayerServiceApplication.class
+com\example\player_service\controller\PlayerController.class
+com\example\player_service\repository\PlayerRepository.class
+com\example\player_service\entity\Player.class
