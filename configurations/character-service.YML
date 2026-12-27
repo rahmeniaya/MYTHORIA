@@ -1,0 +1,9 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: character-service
+
+mythoria:
+  message: "Configuration loaded successfully from GitHub!"
