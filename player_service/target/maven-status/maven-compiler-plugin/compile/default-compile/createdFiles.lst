@@ -1,7 +1,0 @@
-com\example\player_service\Player.class
-com\example\player_service\PlayerServiceApplication.class
-com\example\player_service\PlayerDto.class
-com\example\player_service\PlayerController.class
-com\example\player_service\OpenApiConfig.class
-com\example\player_service\PlayerRepository.class
-com\example\player_service\PlayerService.class
