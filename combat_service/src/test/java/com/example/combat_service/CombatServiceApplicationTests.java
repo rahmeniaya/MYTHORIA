@@ -1,10 +1,10 @@
-package com.example.player_service;
+package com.example.combat_service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class PlayerServiceApplicationTests {
+class CombatServiceApplicationTests {
 
 	@Test
 	void contextLoads() {
