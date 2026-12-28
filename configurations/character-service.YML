@@ -5,5 +5,34 @@ spring:
   application:
     name: character-service
 
-mythoria:
-  message: "Configuration loaded successfully from GitHub!"
+  datasource:
+    url: jdbc:h2:mem:characterdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+services:
+  player:
+    name: player-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
