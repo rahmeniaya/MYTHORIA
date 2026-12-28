@@ -1,0 +1,6 @@
+server:
+  port: 8085
+eureka:
+  client:
+    service-url:
+      defaultZone: http://100.116.199.22:8761/eureka
