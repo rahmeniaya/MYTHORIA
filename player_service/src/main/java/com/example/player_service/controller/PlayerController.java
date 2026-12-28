@@ -1,6 +1,8 @@
-package com.example.player_service;
+package com.example.player_service.controller;
 
 
+import com.example.player_service.controller.dto.PlayerDto;
+import com.example.player_service.service.PlayerService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,4 +1,4 @@
-package com.example.player_service;
+package com.example.player_service.controller.dto;
 
 import java.time.LocalDate;
 

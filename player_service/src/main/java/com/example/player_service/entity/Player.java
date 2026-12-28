@@ -1,4 +1,4 @@
-package com.example.player_service;
+package com.example.player_service.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
