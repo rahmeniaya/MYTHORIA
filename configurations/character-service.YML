@@ -26,7 +26,7 @@ spring:
 
 services:
   player:
-    name: player-service
+    name: player_service
 
 management:
   endpoints:
