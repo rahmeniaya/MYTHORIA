@@ -6,7 +6,7 @@ const { characters, monsters } = require('./clients');
 
 const app = express();
 app.use(express.json());
-const PORT = Number(process.env.PORT || 8084);
+const PORT = Number(process.env.PORT || 8085);
 const find = id => db.prepare('SELECT * FROM battles WHERE id = ?').get(Number(id));
 
 app.post('/api/battles', async (req, res) => {
