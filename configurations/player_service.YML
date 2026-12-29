@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: player_service
+    name: player-service
 
   datasource:
     url: jdbc:h2:file:./data/Playerdb
@@ -20,6 +20,14 @@ spring:
     console:
       enabled: true
       path: /h2-console
+
+eureka:
+  instance:
+    hostname: 100.98.85.116
+    prefer-ip-address: false
+  client:
+    service-url:
+      defaultZone: http://100.98.85.116:8761/eureka/
 
 springdoc:
   swagger-ui:

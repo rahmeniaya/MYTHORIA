@@ -24,6 +24,14 @@ spring:
       enabled: true
       path: /h2-console
 
+eureka:
+  instance:
+    hostname: 100.85.55.56
+    prefer-ip-address: false
+  client:
+    service-url:
+      defaultZone: http://100.98.85.116:8761/eureka/
+
 management:
   endpoints:
     web:

@@ -2,6 +2,8 @@ spring.application.name=gateway
 server.port=9000
   
   # Eureka Client
+eureka.instance.hostname=100.98.85.116
+eureka.instance.prefer-ip-address=false
 eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
 eureka.client.register-with-eureka=true
 eureka.client.fetch-registry=true
